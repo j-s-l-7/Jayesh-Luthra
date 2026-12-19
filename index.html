@@ -75,6 +75,17 @@
             color: var(--ink);
         }
 
+        .news {
+            margin: clamp(18px, 4.5vh, 32px) 0 0;
+            font-size: clamp(14px, 3.9vw, 17px);
+        }
+
+        .news a {
+            color: var(--ink);
+            text-decoration: none;
+            border-bottom: 1px solid var(--faint);
+        }
+
         .rule {
             width: 32px;
             height: 1px;
@@ -113,6 +124,7 @@
         <p>Something is being thoughtfully built here, and it isn't quite ready to be seen. Thank you for stopping by.</p>
         <div class="rule"></div>
         <p class="date">Opening February 6, 2027</p>
+        <p class="news">Meanwhile, read <a href="/nishkarsh/">Nishkarsh</a>, the weekly newsletter.</p>
     </main>
     <footer>Jayesh Luthra</footer>
 </body>
