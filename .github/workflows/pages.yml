@@ -24,11 +24,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Publish only the page and the newsletter folder — never README or .github.
+      # Publish only the page, the newsletter and the project page — never README or .github.
       - name: Stage site files
         run: |
           mkdir _site && cp index.html _site/
           if [ -d nishkarsh ]; then cp -R nishkarsh _site/; fi
+          if [ -d project ]; then cp -R project _site/; fi
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
